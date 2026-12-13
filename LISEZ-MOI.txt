@@ -1,11 +1,11 @@
-TIB GROUPE — SITE VITRINE V6
+TIB GROUPE — SITE VITRINE V7
 =============================
 
 CONTENU
-- index.html : page unique qui regroupe l’accueil, les valeurs, l’écosystème et les cinq présentations de projets.
+- index.html : page unique qui regroupe l’accueil, les valeurs, l’écosystème et les six présentations de projets.
 - style.css : styles responsive communs.
 - script.js : interactions, navigation active, animations et aperçu téléphone.
-- assets/ : logos et images du site, dont la nouvelle identité Swiftly et les logos SwiftlyDrop, SwiftlyBluetooth et Swiftly Notes.
+- assets/ : logos et images du site, dont la nouvelle identité Swiftly les logos SwiftlyDrop, SwiftlyBluetooth et Swiftly Notes, ainsi que le nouveau logo Tib Calculatrice.
 
 AUCUN PHP / AUCUN BACKEND
 Le site est entièrement statique : HTML, CSS, JavaScript et fichiers d’images. Il ne contient aucun fichier PHP ni dépendance à un serveur applicatif. Il peut être publié sur GitHub Pages ou un hébergement de fichiers statiques.
@@ -19,10 +19,15 @@ APERÇU TÉLÉPHONE
 - Sur PC, cliquer sur « Aperçu téléphone » ou appuyer sur E.
 - Le bouton permet de revenir au mode ordinateur.
 - Sur un vrai téléphone, le site s’adapte automatiquement à l’écran.
+- Le menu est replié derrière un bouton dédié : ouverture au toucher, fermeture après sélection ou avec Échap.
+- Les cartes, les boutons, les projets, les jeux Scratch et le pied de page sont optimisés pour les petits écrans.
+- Les éléments tactiles disposent de zones plus confortables et la page évite les débordements horizontaux.
 
 À SAVOIR
 - Toutes les anciennes pages projet ont été réunies dans index.html : il n’y a plus de navigation vers des fichiers HTML séparés.
 - Les contenus des pages V5 ont été conservés et leurs liens internes convertis en ancres.
+- La présentation Tib Calculatrice inclut son nouveau logo, sa carte d’accueil et sa rubrique dédiée.
+- La version V7 conserve la mise en page ordinateur et améliore l’expérience téléphone avec un menu compact et des composants adaptés.
 - La présentation Swiftly utilise le nouveau logo principal et les nouveaux logos des trois modules décrits comme actuels dans le dossier de référence.
 - Les logos SwiftlyChat et SwiftlyWordTransfer ne sont pas affichés : le dossier de référence les indique comme anciennes idées, pas comme modules actuels.
 - Les jeux Scratch nécessitent toujours une connexion Internet.

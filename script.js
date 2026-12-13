@@ -4,6 +4,9 @@
   });
 
   const toggle = document.querySelector('#deviceToggle');
+  const mobileMenuToggle = document.querySelector('#mobileMenuToggle');
+  const siteHeader = document.querySelector('.site-header');
+  const primaryNav = document.querySelector('#primaryNavigation');
   const live = document.querySelector('#modeAnnouncement');
   const shell = document.querySelector('#site-shell');
   let desktopScrollY = window.scrollY;
@@ -68,11 +71,47 @@
       window.scrollTo(0, desktopScrollY);
     }
     setupRevealObserver();
+    // Recrée l'observateur avec le bon conteneur de défilement (page ou aperçu).
+    if (typeof setupNavObserver === 'function') setupNavObserver();
   };
 
   if (toggle) toggle.addEventListener('click', () => {
     setPreviewMode(!document.body.classList.contains('preview-mobile'));
   });
+
+  // Menu compact sur téléphone et dans l'aperçu mobile.
+  const isMobileLayout = () => document.body.classList.contains('preview-mobile')
+    || window.matchMedia('(max-width: 680px)').matches;
+  const setMobileMenuOpen = (open) => {
+    if (!siteHeader || !mobileMenuToggle) return;
+    siteHeader.classList.toggle('nav-open', open);
+    mobileMenuToggle.setAttribute('aria-expanded', String(open));
+    mobileMenuToggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  };
+  if (mobileMenuToggle) {
+    mobileMenuToggle.addEventListener('click', () => {
+      setMobileMenuOpen(!siteHeader.classList.contains('nav-open'));
+    });
+  }
+  if (primaryNav) {
+    primaryNav.addEventListener('click', (event) => {
+      if (event.target.closest('a[href^="#"]')) setMobileMenuOpen(false);
+    });
+  }
+  document.addEventListener('click', (event) => {
+    if (siteHeader && siteHeader.classList.contains('nav-open') && !siteHeader.contains(event.target)) {
+      setMobileMenuOpen(false);
+    }
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && siteHeader && siteHeader.classList.contains('nav-open')) {
+      setMobileMenuOpen(false);
+      mobileMenuToggle?.focus();
+    }
+  });
+  window.addEventListener('resize', () => {
+    if (!isMobileLayout()) setMobileMenuOpen(false);
+  }, { passive: true });
 
   setupRevealObserver();
 
