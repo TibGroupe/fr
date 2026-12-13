@@ -1,0 +1,33 @@
+TIB GROUPE — SITE VITRINE V6
+=============================
+
+CONTENU
+- index.html : page unique qui regroupe l’accueil, les valeurs, l’écosystème et les cinq présentations de projets.
+- style.css : styles responsive communs.
+- script.js : interactions, navigation active, animations et aperçu téléphone.
+- assets/ : logos et images du site, dont la nouvelle identité Swiftly et les logos SwiftlyDrop, SwiftlyBluetooth et Swiftly Notes.
+
+AUCUN PHP / AUCUN BACKEND
+Le site est entièrement statique : HTML, CSS, JavaScript et fichiers d’images. Il ne contient aucun fichier PHP ni dépendance à un serveur applicatif. Il peut être publié sur GitHub Pages ou un hébergement de fichiers statiques.
+
+OUVRIR
+1. Extraire entièrement l’archive.
+2. Ouvrir index.html dans un navigateur moderne.
+3. Utiliser le menu supérieur pour accéder aux différentes rubriques.
+
+APERÇU TÉLÉPHONE
+- Sur PC, cliquer sur « Aperçu téléphone » ou appuyer sur E.
+- Le bouton permet de revenir au mode ordinateur.
+- Sur un vrai téléphone, le site s’adapte automatiquement à l’écran.
+
+À SAVOIR
+- Toutes les anciennes pages projet ont été réunies dans index.html : il n’y a plus de navigation vers des fichiers HTML séparés.
+- Les contenus des pages V5 ont été conservés et leurs liens internes convertis en ancres.
+- La présentation Swiftly utilise le nouveau logo principal et les nouveaux logos des trois modules décrits comme actuels dans le dossier de référence.
+- Les logos SwiftlyChat et SwiftlyWordTransfer ne sont pas affichés : le dossier de référence les indique comme anciennes idées, pas comme modules actuels.
+- Les jeux Scratch nécessitent toujours une connexion Internet.
+- Les pages décrivent parfois des fonctions ou architectures en préparation : leur présence sur le site ne signifie pas qu’elles sont déjà livrées.
+
+CONTACT
+TibGroupe@protonmail.com
+https://github.com/TibGroupe
