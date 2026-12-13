@@ -1,0 +1,10 @@
+TIB GROUPE — MANIFESTE DES RESSOURCES DU SITE
+
+- tibgroupe-logo.png : LogoTibGroupe_SansFond.png
+- swiftly-logo.png : Swiftly_Horizontal.png
+- tibcloud-logo.png : TibCloud_Horizontal_Clair.png
+- tibdashboard-logo.png : TibDashboard_Horizontal_Light.png (brand pack officiel)
+- tibgame-bytibgroupe.png : Untitled_Project2-removebg-preview.png (logo Tib Game by TIB GROUPE)
+- revente-plus-logo.png : image(1).png du dossier logo Revente+
+
+Le dossier source « logo » et les documents « info » sont conservés à la racine du dossier TIB GROUPE.
